@@ -1,0 +1,12 @@
+[package]
+name = "text_layout"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fontdb = "0.23.0"
+harfrust = "0.3.1"
+icu = "2.0.0"
+raqote = "0.8.5"
+scraper = "0.24.0"
+skrifa = "0.37.0"
